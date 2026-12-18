@@ -1,7 +1,7 @@
 export interface Anime {
   id: number;
   en: string;
-  /** Japanese reading in rōmaji (Jikan `title`), e.g. "Shingeki no Kyojin" */
+  /** Japanese reading in rōmaji (AniList `title.romaji`), e.g. "Shingeki no Kyojin" */
   reading?: string;
   jp: string;
   year: number;
@@ -17,7 +17,7 @@ export interface Anime {
   h: number;
   synopsis: string;
   short: string;
-  /** cover art URL (from Jikan); absent for fallback data → gradient placeholder */
+  /** cover art URL (from AniList); absent for fallback data → gradient placeholder */
   image?: string;
 }
 
@@ -32,7 +32,7 @@ export interface Character {
   info: [string, string][];
   quote: string;
   sections: [string, string][];
-  /** portrait URL (from Jikan); absent for fallback data → gradient placeholder */
+  /** portrait URL (from AniList); absent for fallback data → gradient placeholder */
   image?: string;
   /** MAL favourites count — used to rank "popular characters" */
   favorites?: number;
@@ -42,13 +42,13 @@ export interface Character {
 export interface Catalog {
   anime: Anime[];
   characters: Character[];
-  /** current-season anime (from Jikan /seasons/now), for the home seasonal rail */
+  /** current-season anime (from AniList, current season), for the home seasonal rail */
   seasonal: Anime[];
   /** where the data came from, surfaced in the UI */
-  source: 'jikan' | 'fallback';
+  source: 'anilist' | 'fallback';
 }
 
-/** Curated lore fields Jikan does not provide (power/weapon/affiliation, etc.). */
+/** Curated lore fields AniList does not provide (power/weapon/affiliation, etc.). */
 export interface CharOverride {
   gender?: string;
   age?: string;
