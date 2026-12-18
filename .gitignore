@@ -10,3 +10,6 @@ _reference
 _tmp
 
 .vercel
+
+# temp build log
+_tmp_build.log
