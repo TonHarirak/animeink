@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+tsconfig.tsbuildinfo
+
+# original design source + extraction scripts (reference only)
+_reference
+_tmp
+
+.vercel
