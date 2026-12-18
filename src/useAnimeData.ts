@@ -1,6 +1,18 @@
 import { useEffect, useState } from 'react';
 import { FALLBACK_CATALOG } from './data';
+import { ANIME_TH } from './thaiText';
 import type { Catalog } from './types';
+
+/** Overlay hand-written Thai synopsis/short onto the catalog (survives rebuilds). */
+function applyThaiText(cat: Catalog): Catalog {
+  return {
+    ...cat,
+    anime: cat.anime.map((a) => {
+      const th = ANIME_TH[a.id];
+      return th ? { ...a, synopsis: th.synopsis ?? a.synopsis, short: th.short ?? a.short } : a;
+    }),
+  };
+}
 
 export interface DataState {
   catalog: Catalog | null;
@@ -26,7 +38,7 @@ export function useAnimeData(): DataState {
         if (res.ok) {
           const cat = (await res.json()) as Catalog;
           if (alive && Array.isArray(cat.anime) && cat.anime.length) {
-            setState({ catalog: cat, loading: false, warning: null });
+            setState({ catalog: applyThaiText(cat), loading: false, warning: null });
             return;
           }
         }
