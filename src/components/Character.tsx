@@ -156,6 +156,9 @@ function Detail({ s }: { s: Store }) {
 
   return (
     <div className="slidein">
+      <button className="hv-outline" onClick={() => s.selectCharAnime(anime.id)}
+        style={{ background: 'none', border: '2px solid #15130e', fontWeight: 700, fontSize: 12, padding: '6px 12px', cursor: 'pointer', marginBottom: 12, color: 'var(--text)' }}>← ย้อนกลับ</button>
+
       <div style={{ fontSize: 12, color: '#8c8678', fontWeight: 600, marginBottom: 14 }}>
         <span onClick={s.openCharBrowse} style={{ cursor: 'pointer' }}>ตัวละคร</span>
         {' › '}
