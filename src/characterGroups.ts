@@ -281,6 +281,40 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
     { title: 'ต้นไม้เขียว (Aogiri Tree)', names: ['Ayato', 'Tatara', 'Noro', 'Oomori', 'Rize', 'Kanou', 'Nico'] },
   ],
 
+  // ----- Re:ZERO -----
+  31240: [
+    { title: 'ฝ่ายเอมีเลีย / คฤหาสน์ (Emilia Camp)', names: ['Emilia', 'Subaru', 'Rem', 'Ram', 'Beatrice', 'Puck', 'Roswaal', 'Frederica', 'Petra', 'Otto', 'Patrasche'] },
+    { title: 'ผู้ท้าชิงบัลลังก์ & อัศวิน (Royal Selection)', names: ['Crusch', 'Argyle', 'Astrea', 'Anastasia', 'Julius', 'Ricardo', 'Pearlbaton', 'Priscilla', 'Aldebaran', 'Felt', 'Rom', 'Gaston'] },
+    { title: 'ลัทธิมารวิทช์ & ศัตรู (Witch Cult & Enemies)', names: ['Satella', 'Petelgeuse', 'Elsa', 'Meili'] },
+  ],
+
+  // ----- Mob Psycho 100 -----
+  32182: [
+    { title: 'ฝ่ายโมบ & เพื่อน (Mob & Allies)', names: ['Shigeo', 'Reigen', 'Ekubo', 'Teruki', 'Ritsu', 'Tome', 'Mezato', 'Takane', 'Gouda', 'Onigawara', 'Tokugawa', 'Mob no Haha', 'Mob no Chichi'] },
+    { title: 'กลุ่มคลอว์ (Claw)', names: ['Suzuki', 'Sagawa', 'Kumagawa', 'Yamamura', 'Ryohei Shimura', 'Koyama', 'Tsuchiya', 'Matsuo', 'Kamuro', 'Mukai', 'Takeshi Hoshino', 'Ishiguro', 'Muraki', 'Shiratori', 'Rei Kurosaki', 'Sakurai', 'Kijibayashi', 'Edano'] },
+  ],
+
+  // ----- OSHI NO KO -----
+  52034: [
+    { title: 'ตระกูลโฮชิโนะ (Hoshino Family)', names: ['Hoshino'] },
+    { title: 'ไอดอล B-Komachi (Idols)', names: ['Arima', 'MEM-cho', 'Minami Kotobuki', 'Frill', 'Lala', 'Yuki Sumi', 'Ruby'] },
+    { title: 'วงการแสดง & ทีมงาน (Showbiz)', names: ['Kurokawa', 'Narushima', 'Himekawa', 'Gotanda', 'Samejima', 'Raida', 'Kamoshida', 'Kaburagi', 'Pieyon', 'Aquamarine', 'Saitou', 'Kichijouji'] },
+  ],
+
+  // ----- Vinland Saga -----
+  37521: [
+    { title: 'กองทหารรับจ้าง (Mercenaries)', names: ['Askeladd', 'Thorfinn', 'Bjorn', 'Atli', 'Torgrim', 'Asgeir', 'Thorkell'] },
+    { title: 'ราชวงศ์เดนมาร์ก (Danish Royalty)', names: ['Canute', 'Sweyn', 'Ragnar', 'Floki', 'Gunnar', 'Willibald', 'Halfdan'] },
+    { title: 'หมู่บ้าน & ครอบครัว (Village & Family)', names: ['Thors', 'Ylva', 'Helga', 'Leif', 'Ari', 'Faxi'] },
+  ],
+
+  // ----- Fate/Zero -----
+  10087: [
+    { title: 'ทีมเซเบอร์ & ไอน์ซแบร์น (Saber / Einzbern)', names: ['Kiritsugu', 'Artoria', 'Irisviel', 'Illyasviel', 'Maiya', 'Natalia', 'Leysritt', 'Jubstacheit'] },
+    { title: 'ทีมอาเชอร์ & โทซากะ/โคโตมิเนะ (Archer / Tohsaka)', names: ['Tokiomi', 'Rin Toosaka', 'Aoi', 'Kotomine', 'Gilgamesh', 'Hassan', 'Sakura Matou'] },
+    { title: 'ผู้เรียก & เซอร์แวนต์อื่น (Other Masters & Servants)', names: ['Iskandar', 'Waver', 'Diarmuid', 'Kayneth', 'Sola-Ui', 'Gilles', 'Ryuunosuke Uryuu', 'Lancelot', 'Kariya', 'Zouken'] },
+  ],
+
   // ----- Gintama (shared across season entries) -----
   28977: GINTAMA,
   9969: GINTAMA,
