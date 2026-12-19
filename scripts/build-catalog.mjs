@@ -12,7 +12,31 @@ const API = 'https://graphql.anilist.co';
 const TOP_LIMIT = 14;
 const SEASON_LIMIT = 8;
 const CHARS_PER_ANIME = 300; // cap kept per series (AniList lists up to ~500)
-const CURATED_IDS = [1604, 20, 269, 21, 40748, 31964]; // MAL ids: KHR, Naruto, Bleach, One Piece, JJK, MHA
+const CURATED_IDS = [
+  // core series (groups/lore depend on these)
+  1604, 20, 269, 21, 40748, 31964, // KHR, Naruto, Bleach, One Piece, JJK, MHA
+  // popular additions
+  44511, // Chainsaw Man
+  50265, // Spy x Family
+  52034, // Oshi no Ko
+  37521, // Vinland Saga
+  32182, // Mob Psycho 100
+  31240, // Re:Zero
+  1575,  // Code Geass
+  33352, // Violet Evergarden
+  30276, // One Punch Man
+  20583, // Haikyu!!
+  38691, // Dr. Stone
+  49596, // Blue Lock
+  22319, // Tokyo Ghoul
+  10087, // Fate/Zero
+  // kept from earlier seasonal set (would otherwise drop out when the season rolls over)
+  61469, // Steel Ball Run (JoJo Part 7)
+  61323, // Blue Box Season 2
+  54250, // Made in Abyss: Mezameru Shinpi
+  50668, // Witch on the Holy Night
+  53913, // Reincarnated as a Sword Season 2
+];
 // Some anime entries link only a slice of the cast (e.g. REBORN! has 86, but its
 // manga has the full 122 incl. the Shimon Family). Characters share one AniList
 // id across media, so we merge the manga's cast in and dedupe. Keyed anime idMal → manga AniList id.
