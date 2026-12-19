@@ -139,11 +139,11 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
   21: [
     { title: 'โจรสลัดหมวกฟาง (Straw Hat Pirates)', names: ['Luffy', 'Roronoa', 'Nami', 'Usopp', 'Sanji', 'Tony Tony', 'Nico, Robin', 'Franky', 'Brook', 'Jinbe'] },
     { title: 'ชิจิบุไค (Seven Warlords)', names: ['Crocodile', 'Mihawk', 'Doflamingo', 'Boa, Hancock', 'Bartholomew', 'Gecko', 'Trafalgar', 'Buggy'] },
-    { title: 'ยอนโก & ตำนาน (Four Emperors)', names: ['Shanks', 'Newgate', 'Kaidou', 'Charlotte, Linlin', 'Teach', 'Gol D., Roger', 'Rayleigh', 'Xebec', 'Oden'] },
-    { title: 'โจรสลัดหนวดขาว (Whitebeard Pirates)', names: ['Marco', 'Portgas D., Ace', 'Izou'] },
+    { title: 'ยอนโก & ตำนาน (Four Emperors)', names: ['Shanks', 'Newgate', 'Kaidou', 'Charlotte, Linlin', 'Teach', 'Roger Gold', 'Rayleigh', 'Xebec', 'Oden'] },
+    { title: 'โจรสลัดหนวดขาว (Whitebeard Pirates)', names: ['Marco', 'Portgas', 'Izou'] },
     { title: 'โจรสลัดบิ๊กมัม (Big Mom Pirates)', names: ['Charlotte', 'Capone'] },
     { title: 'กองทัพเรือ (Marines)', names: ['Garp', 'Sengoku', 'Sakazuki', 'Kuzan', 'Borsalino', 'Smoker', 'Koby', 'Tashigi', 'Hina', 'Isshou', 'Zephyr', 'Bogard'] },
-    { title: 'กองทัพปฏิวัติ (Revolutionary Army)', names: ['Monkey D., Dragon', 'Sabo', 'Koala', 'Ivankov'] },
+    { title: 'กองทัพปฏิวัติ (Revolutionary Army)', names: ['Dragon', 'Sabo', 'Koala', 'Ivankov'] },
     { title: 'CP9 (Cipher Pol)', names: ['Lucci', 'Kaku', 'Kalifa', 'Kumadori'] },
     { title: 'ดาวรุ่งสิบเอ็ด (Worst Generation)', names: ['Eustass', 'Killer', 'Hawkins', 'Scratchmen', 'X, Drake', 'Jewelry'] },
     { title: 'กองเรือพันธมิตรหมวกฟาง (Grand Fleet)', names: ['Bartolomeo', 'Cavendish', 'Leo'] },
@@ -161,7 +161,7 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
   // ----- My Hero Academia -----
   31964: [
     { title: 'ห้อง 1-A (Class 1-A)', names: ['Midoriya, Izuku', 'Bakugou, Katsuki', 'Todoroki, Shouto', 'Uraraka', 'Iida, Tenya', 'Asui, Tsuyu', 'Kirishima', 'Kaminari', 'Yaoyorozu', 'Tokoyami', 'Jirou, Kyouka', 'Ashido', 'Mineta', 'Aoyama, Yuuga', 'Sero', 'Hagakure', 'Shouji', 'Ojiro', 'Kouda', 'Satou, Rikidou'] },
-    { title: 'ฮีโร่มืออาชีพ (Pro Heroes)', names: ['All Might', 'Aizawa, Shouta', 'Todoroki, Enji', 'Yamada, Hizashi', 'Kayama', 'Takeyama', 'Nezu', 'Thirteen', 'Snipe', 'Ectoplasm', 'Gran Torino', 'Amajiki', 'Hadou', 'Gunhead', 'Crust'] },
+    { title: 'ฮีโร่มืออาชีพ (Pro Heroes)', names: ['All Might', 'Toshinori', 'Aizawa, Shouta', 'Todoroki, Enji', 'Yamada, Hizashi', 'Kayama', 'Takeyama', 'Nezu', 'Thirteen', 'Snipe', 'Ectoplasm', 'Gran Torino', 'Amajiki', 'Hadou', 'Gunhead', 'Crust'] },
     { title: 'สมาพันธ์ผู้ร้าย (League of Villains)', names: ['Shigaraki', 'All For One', 'Kurogiri', 'Dabi', 'Bubaigawara', 'Akaguro', 'Muscular', 'Mustard', 'Moonfish', 'Gigantomachia', 'Giran', 'Chisaki, Kai', 'Geten', 'Hood'] },
     { title: 'ห้อง 1-B & นักเรียนอื่น (Class 1-B)', names: ['Monoma', 'Kendou, Itsuka', 'Honenuki', 'Kamakiri', 'Awase', 'Kuroiro', 'Kodai, Yui', 'Komori', 'Hatsume'] },
   ],
@@ -195,13 +195,13 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
 
   // ----- Attack on Titan (catalog uses the S1 MAL id 16498) -----
   16498: [
-    { title: 'หน่วยสอดแนม (Survey Corps)', names: ['Yeager, Eren', 'Ackerman, Mikasa', 'Arlert, Armin', 'Levi', 'Smith, Erwin', 'Zoë, Hange', 'Kirstein', 'Springer', 'Blouse, Sasha', 'Lenz, Krista', 'Zacharias', 'Ral, Petra', 'Bozado', 'Jinn, Eld', 'Schultz, Gunther', 'Forster, Floch', 'Hannes', 'Pixis'] },
+    { title: 'หน่วยสอดแนม (Survey Corps)', names: ['Yeager, Eren', 'Ackerman, Mikasa', 'Arlert, Armin', 'Levi', 'Smith, Erwin', 'Hange', 'Ymir', 'Kirstein', 'Springer', 'Blouse, Sasha', 'Lenz, Krista', 'Zacharias', 'Ral, Petra', 'Bozado', 'Jinn, Eld', 'Schultz, Gunther', 'Forster, Floch', 'Hannes', 'Pixis'] },
     { title: 'นักรบมาร์เลย์ (Warriors)', names: ['Braun, Reiner', 'Hoover', 'Leonhart, Annie', 'Zeke', 'Finger, Pieck', 'Galliard', 'Braun, Gabi', 'Grice', 'Magath'] },
     { title: 'ราชวงศ์เรย์ส & รัฐบาล (Royal Family)', names: ['Reiss', 'Ackerman, Kenny', 'Zackly', 'Dok, Nile'] },
   ],
 
-  // ----- Dr. Stone -----
-  62568: [
+  // ----- Dr. Stone (catalog uses MAL id 38691) -----
+  38691: [
     { title: 'อาณาจักรวิทยาศาสตร์ (Kingdom of Science)', names: ['Ishigami, Senkuu', 'Chrome', 'Kaseki', 'Suika', 'Kohaku', 'Asagiri, Gen', 'Nanami, Ryuusui', 'Saionji', 'Ooki, Taiju', 'Ogawa, Yuzuriha', 'Kinrou', 'Ginrou', 'Ruri', 'Francois', 'Chelsea', 'Magma', 'Kokuyou', 'Soyuz', 'Amaryllis'] },
     { title: 'จักรวรรดิสึคาสะ (Tsukasa Empire)', names: ['Shishiou, Tsukasa', 'Hyouga', 'Momiji, Homura', 'Mozu'] },
     { title: 'ทีมอเมริกา (Xeno/Stanley)', names: ['Xeno', 'Snyder, Stanley', 'Brody', 'Barrios', 'Adams, Max', 'Wright, Luna', 'Joel'] },
