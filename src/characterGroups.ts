@@ -234,7 +234,7 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
   50265: [
     { title: 'ครอบครัวฟอร์เจอร์ (Forger Family)', names: ['Forger', 'Bond', 'Briar'] },
     { title: 'หน่วยจารกรรม WISE', names: ['Loid', 'Sylvia', 'Franky', 'Sherwood'] },
-    { title: 'โรงเรียนอีเดน (Eden Academy)', names: ['Damian', 'Becky', 'Henderson', 'Emile', 'Ewen', 'Donovan', 'Swan', 'Walter Evans', 'Bill Watkins'] },
+    { title: 'โรงเรียนอีเดน (Eden Academy)', names: ['Damian', 'Becky', 'Henderson', 'Emile', 'Ewen', 'Swan', 'Walter Evans', 'Bill Watkins'] },
   ],
 
   // ----- Code Geass -----
