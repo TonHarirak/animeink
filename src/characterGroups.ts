@@ -315,6 +315,26 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
     { title: 'ผู้เรียก & เซอร์แวนต์อื่น (Other Masters & Servants)', names: ['Iskandar', 'Waver', 'Diarmuid', 'Kayneth', 'Sola-Ui', 'Gilles', 'Ryuunosuke Uryuu', 'Lancelot', 'Kariya', 'Zouken'] },
   ],
 
+  // ----- Neon Genesis Evangelion -----
+  30: [
+    { title: 'เนิร์ฟ (NERV)', names: ['Shinji', 'Rei', 'Asuka', 'Misato', 'Gendou', 'Ritsuko', 'Kaji', 'Maya', 'Makoto Hyuuga', 'Shigeru Aoba', 'Fuyutsuki', 'Naoko', 'Tokita', 'Pen Pen', 'Yui Ikari'] },
+    { title: 'โรงเรียน (Classmates)', names: ['Suzuhara', 'Aida', 'Horaki'] },
+    { title: 'ซีเล่ & อื่นๆ (SEELE / Angels)', names: ['Keel', 'Kaworu', 'Kyouko'] },
+  ],
+
+  // ----- Violet Evergarden -----
+  33352: [
+    { title: 'บริษัทไปรษณีย์ CH (CH Postal Company)', names: ['Violet', 'Hodgins', 'Baudelaire', 'Benedict', 'Erica', 'Cannary', 'Roland'] },
+    { title: 'ตระกูลบูเกนวิลเลีย (Bougainvillea)', names: ['Bougainvillea'] },
+    { title: 'ลูกค้า & คนรู้จัก (Clients & Acquaintances)', names: ['Luculia', 'Stephanotis', 'Charlotte', 'Magnolia', 'Webster', 'Spencer', 'Damian', 'Aidan', 'Bridget', 'Iberis', 'Nerine', 'Lilian', 'Tiffany'] },
+  ],
+
+  // ----- The Apothecary Diaries -----
+  61987: [
+    { title: 'ราชสำนัก & ขันที (Court & Officials)', names: ['Jinshi', 'Gaoshun', 'Lihaku', 'Basen', 'Rikuson', 'Koutei', 'Lakan', 'Lahan', 'Guen'] },
+    { title: 'หอสนม (Rear Palace)', names: ['Maomao', 'Aaduo', 'Riishu', 'Pairin', 'Meimei', 'Joka', 'Yarite Baba', 'Kanan', 'Bai Niangniang', 'Kyou-u'] },
+  ],
+
   // ----- Gintama (shared across season entries) -----
   28977: GINTAMA,
   9969: GINTAMA,
