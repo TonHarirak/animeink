@@ -244,6 +244,43 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
     { title: 'โรงเรียนแอชฟอร์ด (Ashford Academy)', names: ['Shirley', 'Milly', 'Rivalz', 'Nina', 'Lloyd', 'Croomy', 'Arthur'] },
   ],
 
+  // ----- One-Punch Man -----
+  30276: [
+    { title: 'สมาคมฮีโร่ (Hero Association)', names: ['Saitama', 'Genos', 'Tatsumaki', 'Fubuki', 'Bang', 'Bad', 'King', 'Zombieman', 'Puri-Puri', 'Satoru', 'Kamikaze', 'Senkou no Flash', 'Amai Mask', 'Kurobikari', 'Butagami', 'Banken Man', 'Suiryu', 'Sneck', 'Stinger', 'Tanktop', 'Lily', 'Charanko', 'Iaian', 'Kuseno', 'Bofoi', 'Sitch', 'Sekingar', 'Agoni', 'Jet Nice Guy', 'Smile Man'] },
+    { title: 'เหล่าร้าย & สัตว์ประหลาด (Monsters)', names: ['Garou', 'Sonic', 'Boros', 'Mosquito', 'Armored Gorilla', 'Asura Kabuto', 'Vaccine Man', 'Shinkaiou', 'Geryuganshoop', 'Melzargard', 'Marugori', 'Groribas', 'Kombu Infinity', 'Hammer-Head', 'Ground Dragon', 'Juu Ou', 'Genus', 'Banehige', 'Kanirante', 'Kaeru Otoko', 'Chitei Ou'] },
+  ],
+
+  // ----- Haikyu!! -----
+  20583: [
+    { title: 'คาราสึโนะ (Karasuno)', names: ['Hinata', 'Kageyama', 'Nishinoya', 'Tsukishima', 'Sugawara', 'Ryuunosuke Tanaka', 'Yamaguchi', 'Shimizu', 'Azumane', 'Sawamura', 'Ennoshita', 'Kinoshita', 'Narita', 'Ukai', 'Takeda', 'Shimada', 'Takinoue'] },
+    { title: 'เนโกมะ (Nekoma)', names: ['Kozume', 'Kuroo', 'Yaku', 'Taketora Yamamoto', 'Inuoka', 'Fukunaga', 'Nobuyuki Kai', 'Shibayama', 'Nekomata', 'Naoi'] },
+    { title: 'อาโอบะ โจไซ (Aoba Johsai)', names: ['Oikawa', 'Iwaizumi', 'Kindaichi', 'Kunimi', 'Matsukawa', 'Hanamaki', 'Shigeru Yahaba', 'Shinji Watari', 'Irihata', 'Mizoguchi'] },
+    { title: 'ดาเตโกะ (Date Tech)', names: ['Aone', 'Futakuchi', 'Moniwa', 'Kamasaki', 'Sasaya'] },
+    { title: 'ชิราโตริซาวะ (Shiratorizawa)', names: ['Ushijima'] },
+  ],
+
+  // ----- Blue Lock -----
+  49596: [
+    { title: 'ตัวเอก & พวกพ้อง (Isagi & Allies)', names: ['Yoichi Isagi', 'Bachira', 'Nagi', 'Chigiri', 'Kunigami', 'Reo', 'Hiori', 'Kurona', 'Gagamaru', 'Raichi', 'Aryuu', 'Igarashi', 'Niko', 'Asahi Naruhaya', 'Imamura'] },
+    { title: 'คู่แข่งตัวฉกาจ (Top Rivals)', names: ['Itoshi', 'Shidou', 'Barou', 'Karasu', 'Otoya', 'Yukimiya', 'Tsurugi', 'Ryousuke Kira', 'Tokimitsu', 'Nanase', 'Kiyora', 'Kuon'] },
+    { title: 'ทีมงาน & นักเตะอาชีพ (Staff & Pros)', names: ['Ego', 'Teieri', 'Noel Noa', 'Julian Loki', 'Messi', 'Ronaldo', 'Zico', 'Cabassos', 'Adam Blake', 'Leonardo Luna', 'Dada Silva'] },
+  ],
+
+  // ----- Black Clover -----
+  61967: [
+    { title: 'กระทิงดำ (Black Bulls)', names: ['Asta', 'Noelle', 'Yami', 'Luck', 'Magna', 'Finral', 'Charmy', 'Zora', 'Nacht', 'Kuro Nero', 'Liebe', 'Gimodelo'] },
+    { title: 'รุ่งอรุณทอง (Golden Dawn)', names: ['Yuno', 'Klaus', 'Mimosa', 'Langris', 'Letoile'] },
+    { title: 'ราชวงศ์ & กัปตันอัศวิน (Royalty & Captains)', names: ['Mereoleona', 'Fuegoleon', 'Leopold', 'Kirsch', 'Nozel', 'Nebra', 'Solid', 'Charlotte', 'Rill', 'Dorothy', 'Jack', 'Julius', 'Augustus', 'Kira', 'Granvorka', 'Sol Marron', 'Sekke'] },
+    { title: 'ปีศาจ & ศัตรู (Devils & Enemies)', names: ['Zogratis', 'Lucifero', 'Megicula', 'Lilith', 'Naamah', 'Adrammelech', 'Patry', 'Sally', 'Rades', 'Valtos', 'Lotus', 'Gadjah', 'Floga', 'Recca', 'Moris', 'Smurik'] },
+  ],
+
+  // ----- Tokyo Ghoul -----
+  22319: [
+    { title: 'อันเทกุ & กูลพันธมิตร (Anteiku)', names: ['Kaneki', 'Touka', 'Yoshimura', 'Yomo', 'Irimi', 'Koma', 'Hinami', 'Nishiki', 'Nishio', 'Uta', 'Itori', 'Tsukiyama', 'Banjou'] },
+    { title: 'หน่วยสืบสวนกูล (CCG)', names: ['Arima', 'Amon', 'Suzuya', 'Mado', 'Shinohara', 'Takizawa', 'Marude', 'Houji'] },
+    { title: 'ต้นไม้เขียว (Aogiri Tree)', names: ['Ayato', 'Tatara', 'Noro', 'Oomori', 'Rize', 'Kanou', 'Nico'] },
+  ],
+
   // ----- Gintama (shared across season entries) -----
   28977: GINTAMA,
   9969: GINTAMA,
