@@ -173,6 +173,7 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
     { title: 'กองทัพอเมสทริส (State Military)', names: ['Mustang', 'Hawkeye, Riza', 'Armstrong', 'Hughes, Maes', 'Havoc', 'Breda', 'Falman', 'Fuery', 'Kimblee', 'Grumman', 'Buccaneer', 'Miles', 'Ross, Maria', 'Basque', 'Marcoh'] },
     { title: 'นักรบอิชบาล (Ishvalans)', names: ['Scar'] },
     { title: 'อาณาจักรซิง (Xing)', names: ['Yao, Ling', 'Lan Fan', 'Chang, May', 'Foo', 'Shao May'] },
+    { title: 'ไคเมร่า (Chimera)', names: ['Bido', 'Darius', 'Dolcetto', 'Heinkel', 'Jerso', 'Martel', 'Roa', 'Zampano'] },
   ],
 
   // ----- Hunter x Hunter (2011) -----
