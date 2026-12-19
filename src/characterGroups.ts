@@ -182,7 +182,8 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
     { title: 'ตระกูลโซลดิค (Zoldyck Family)', names: ['Zoldyck'] },
     { title: 'กลุ่มแมงมุม (Phantom Troupe)', names: ['Lucilfer', 'Hisoka', 'Feitan', 'Machi', 'Shalnark', 'Nobunaga', 'Phinks', 'Uvogin', 'Shizuku', 'Pakunoda', 'Bonolenov', 'Franklin'] },
     { title: 'มดไคเมร่า (Chimera Ants)', names: ['Meruem', 'Neferpitou', 'Shaiapouf', 'Menthuthuyoupi', 'Komugi', 'Welfin', 'Ikalgo', 'Colt', 'Zazan', 'Cheetu', 'Leol'] },
-    { title: 'สมาคมนักล่า (Hunter Association)', names: ['Netero', 'Freecss, Ging', 'Pariston', 'Morel', 'Knov', 'Bine, Knuckle', 'McMahon', 'Krueger', 'Kite', 'Cheadle', 'Mizaistom', 'Wing', 'Zushi', 'Hanzo'] },
+    { title: 'ฮันเตอร์ 12 นักษัตร (Zodiacs)', names: ['Pariston', 'Cheadle', 'Mizaistom', 'Botobai', 'Saccho Kobayakawa', 'Saiyuu', 'Ginta', 'Cluck', 'Gel', 'Kanzai', 'Piyon', 'Freecss, Ging'] },
+    { title: 'สมาคมนักล่า (Hunter Association)', names: ['Netero', 'Morel', 'Knov', 'Bine, Knuckle', 'McMahon', 'Krueger', 'Kite', 'Wing', 'Zushi', 'Hanzo'] },
   ],
 
   // ----- Frieren (verified; uncertain demons left to OTHERS) -----
