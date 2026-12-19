@@ -261,8 +261,8 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
 
   // ----- Blue Lock -----
   49596: [
-    { title: 'ตัวเอก & พวกพ้อง (Isagi & Allies)', names: ['Yoichi Isagi', 'Bachira', 'Nagi', 'Chigiri', 'Kunigami', 'Reo', 'Hiori', 'Kurona', 'Gagamaru', 'Raichi', 'Aryuu', 'Igarashi', 'Niko', 'Asahi Naruhaya', 'Imamura'] },
-    { title: 'คู่แข่งตัวฉกาจ (Top Rivals)', names: ['Itoshi', 'Shidou', 'Barou', 'Karasu', 'Otoya', 'Yukimiya', 'Tsurugi', 'Ryousuke Kira', 'Tokimitsu', 'Nanase', 'Kiyora', 'Kuon'] },
+    { title: 'ทีม Z (Team Z)', names: ['Yoichi Isagi', 'Meguru', 'Kunigami', 'Chigiri', 'Gagamaru', 'Raichi', 'Igarashi', 'Kuon', 'Asahi Naruhaya', 'Imamura', 'Iemon', 'Ryousuke Kira'] },
+    { title: 'นักเตะเด่นอื่นๆ (Other Top Strikers)', names: ['Itoshi', 'Shidou', 'Nagi', 'Reo Mikage', 'Barou', 'Karasu', 'Otoya', 'Yukimiya', 'Tsurugi', 'Tokimitsu', 'Nanase', 'Kiyora', 'Hiori', 'Kurona', 'Aryuu', 'Niko'] },
     { title: 'ทีมงาน & นักเตะอาชีพ (Staff & Pros)', names: ['Ego', 'Teieri', 'Noel Noa', 'Julian Loki', 'Messi', 'Ronaldo', 'Zico', 'Cabassos', 'Adam Blake', 'Leonardo Luna', 'Dada Silva'] },
   ],
 
@@ -270,15 +270,15 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
   61967: [
     { title: 'กระทิงดำ (Black Bulls)', names: ['Asta', 'Noelle', 'Yami', 'Luck', 'Magna', 'Finral', 'Charmy', 'Zora', 'Nacht', 'Kuro Nero', 'Liebe', 'Gimodelo'] },
     { title: 'รุ่งอรุณทอง (Golden Dawn)', names: ['Yuno', 'Klaus', 'Mimosa', 'Langris', 'Letoile'] },
-    { title: 'ราชวงศ์ & กัปตันอัศวิน (Royalty & Captains)', names: ['Mereoleona', 'Fuegoleon', 'Leopold', 'Kirsch', 'Nozel', 'Nebra', 'Solid', 'Charlotte', 'Rill', 'Dorothy', 'Jack', 'Julius', 'Augustus', 'Kira', 'Granvorka', 'Sol Marron', 'Sekke'] },
-    { title: 'ปีศาจ & ศัตรู (Devils & Enemies)', names: ['Zogratis', 'Lucifero', 'Megicula', 'Lilith', 'Naamah', 'Adrammelech', 'Patry', 'Sally', 'Rades', 'Valtos', 'Lotus', 'Gadjah', 'Floga', 'Recca', 'Moris', 'Smurik'] },
+    { title: 'ราชวงศ์ & กัปตันอัศวิน (Royalty & Captains)', names: ['Mereoleona', 'Fuegoleon', 'Leopold', 'Kirsch', 'Nozel', 'Nebra', 'Solid', 'Charlotte', 'Rill', 'Dorothy', 'Jack', 'Julius', 'Augustus', 'Kira', 'Granvorka'] },
+    { title: 'ปีศาจ & ศัตรู (Devils & Enemies)', names: ['Zogratis', 'Lucifero', 'Megicula', 'Lilith', 'Naamah', 'Adrammelech', 'Patry', 'Sally', 'Rades', 'Valtos', 'Lotus', 'Floga', 'Recca', 'Moris', 'Smurik'] },
   ],
 
   // ----- Tokyo Ghoul -----
   22319: [
     { title: 'อันเทกุ & กูลพันธมิตร (Anteiku)', names: ['Kaneki', 'Touka', 'Yoshimura', 'Yomo', 'Irimi', 'Koma', 'Hinami', 'Nishiki', 'Nishio', 'Uta', 'Itori', 'Tsukiyama', 'Banjou'] },
     { title: 'หน่วยสืบสวนกูล (CCG)', names: ['Arima', 'Amon', 'Suzuya', 'Mado', 'Shinohara', 'Takizawa', 'Marude', 'Houji'] },
-    { title: 'ต้นไม้เขียว (Aogiri Tree)', names: ['Ayato', 'Tatara', 'Noro', 'Oomori', 'Rize', 'Kanou', 'Nico'] },
+    { title: 'ต้นไม้เขียว (Aogiri Tree)', names: ['Ayato', 'Tatara', 'Noro', 'Oomori', 'Kanou', 'Nico'] },
   ],
 
   // ----- Re:ZERO -----
@@ -303,8 +303,8 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
 
   // ----- Vinland Saga -----
   37521: [
-    { title: 'กองทหารรับจ้าง (Mercenaries)', names: ['Askeladd', 'Thorfinn', 'Bjorn', 'Atli', 'Torgrim', 'Asgeir', 'Thorkell'] },
-    { title: 'ราชวงศ์เดนมาร์ก (Danish Royalty)', names: ['Canute', 'Sweyn', 'Ragnar', 'Floki', 'Gunnar', 'Willibald', 'Halfdan'] },
+    { title: 'กองทหารรับจ้าง (Mercenaries)', names: ['Askeladd', 'Thorfinn', 'Bjorn', 'Atli', 'Torgrim', 'Asgeir'] },
+    { title: 'ราชวงศ์เดนมาร์ก (Danish Royalty)', names: ['Canute', 'Sweyn', 'Ragnar', 'Floki', 'Gunnar', 'Willibald', 'Halfdan', 'Thorkell'] },
     { title: 'หมู่บ้าน & ครอบครัว (Village & Family)', names: ['Thors', 'Ylva', 'Helga', 'Leif', 'Ari', 'Faxi'] },
   ],
 
