@@ -17,15 +17,15 @@ const SERIES_OVERRIDES: Record<number, OverrideDef[]> = {
   1604: [
     // ---- Vongola Famiglia ----
     { names: ['Tsunayoshi'], gender: 'ชาย', age: '14 ปี', height: '157 ซม.', weight: '47 กก.', power: 'เปลวไฟธาตุนภา (Sky Flame) · Hyper Dying Will', weapon: 'X-Gloves (Vongola Gear)', affiliation: 'วองโกล่า — Decimo (รุ่นที่ 10)' },
-    { names: ['Gokudera'], gender: 'ชาย', age: '14 ปี', power: 'เปลวไฟธาตุพายุ (Storm Flame)', weapon: 'ระเบิด · Sistema C.A.I.', affiliation: 'วองโกล่า — Storm Guardian' },
+    { names: ['Gokudera'], gender: 'ชาย', age: '14 ปี', power: 'เปลวไฟธาตุวายุ (Storm Flame)', weapon: 'ระเบิด · Sistema C.A.I.', affiliation: 'วองโกล่า — Storm Guardian' },
     { names: ['Takeshi'], gender: 'ชาย', age: '14 ปี', power: 'เปลวไฟธาตุพิรุณ (Rain Flame)', weapon: 'ดาบชิงุเระ คินโทกิ (Shigure Kintoki)', affiliation: 'วองโกล่า — Rain Guardian' },
     { names: ['Hibari'], gender: 'ชาย', age: '15 ปี', power: 'เปลวไฟธาตุเมฆา (Cloud Flame)', weapon: 'ทงฟา (Tonfa)', affiliation: 'วองโกล่า — Cloud Guardian · Foundation' },
-    { names: ['Mukuro'], gender: 'ชาย', age: '15 ปี', power: 'เปลวไฟธาตุหมอก (Mist Flame) · วิถีหกภพ', weapon: 'ตรีศูล (Trident)', affiliation: 'วองโกล่า — Mist Guardian · Kokuyo' },
-    { names: ['Chrome'], gender: 'หญิง', age: '14 ปี', power: 'เปลวไฟธาตุหมอก (Mist Flame)', weapon: 'ตรีศูล (Trident)', affiliation: 'วองโกล่า — Mist Guardian · Kokuyo' },
-    { names: ['Lambo'], gender: 'ชาย', age: '5 ปี (15 ปีในร่างโต)', power: 'เปลวไฟธาตุสายฟ้า (Lightning Flame)', weapon: 'เขาวัว · Ten Year Bazooka', affiliation: 'วองโกล่า — Lightning Guardian' },
+    { names: ['Mukuro'], gender: 'ชาย', age: '15 ปี', power: 'เปลวไฟธาตุสายหมอก (Mist Flame) · วิถีหกภพ', weapon: 'ตรีศูล (Trident)', affiliation: 'วองโกล่า — Mist Guardian · Kokuyo' },
+    { names: ['Chrome'], gender: 'หญิง', age: '14 ปี', power: 'เปลวไฟธาตุสายหมอก (Mist Flame)', weapon: 'ตรีศูล (Trident)', affiliation: 'วองโกล่า — Mist Guardian · Kokuyo' },
+    { names: ['Lambo'], gender: 'ชาย', age: '5 ปี (15 ปีในร่างโต)', power: 'เปลวไฟธาตุอัสนี (Lightning Flame)', weapon: 'เขาวัว · Ten Year Bazooka', affiliation: 'วองโกล่า — Lightning Guardian' },
 
     // ---- Arcobaleno ----
-    { names: ['Reborn'], gender: 'ชาย', power: 'เปลวไฟธาตุสุริยา (Sun) · Arcobaleno', weapon: 'ปืน · Leon (กิ้งก่าแปลงร่าง)', affiliation: 'อาร์โคบาเลโน่ (จุกเหลือง) · ติวเตอร์วองโกล่า' },
+    { names: ['Reborn'], gender: 'ชาย', power: 'เปลวไฟธาตุอรุณ (Sun) · Arcobaleno', weapon: 'ปืน · Leon (กิ้งก่าแปลงร่าง)', affiliation: 'อาร์โคบาเลโน่ (จุกเหลือง) · ติวเตอร์วองโกล่า' },
     { names: ['Colonnello'], gender: 'ชาย', power: 'Arcobaleno (สายฝน)', weapon: 'ปืนไรเฟิล', affiliation: 'อาร์โคบาเลโน่ (จุกน้ำเงิน)' },
     { names: ['Verde'], gender: 'ชาย', power: 'Arcobaleno (สายฟ้า)', weapon: 'เทคโนโลยี · หุ่นยนต์', affiliation: 'อาร์โคบาเลโน่ (จุกเขียว)' },
     { names: ['Skull'], gender: 'ชาย', power: 'Arcobaleno (เมฆ)', weapon: 'มอเตอร์ไซค์ · สตันต์', affiliation: 'อาร์โคบาเลโน่ (จุกม่วง)' },
@@ -495,11 +495,11 @@ const SERIES_BIOS: Record<number, BioOverrideDef[]> = {
   // ----- Katekyō Hitman REBORN! (1604) -----
   1604: [
     { names: ['Tsunayoshi'], sections: [['ภาพรวม · ABOUT', 'ซาวาดะ ซึนะโยชิ (ซึนะ) เด็กขี้แพ้ที่ถูกเลือกให้เป็นหัวหน้าวองโกล่ารุ่นที่ 10 ด้วยการฝึกของรีบอร์น เขาค่อยๆ เติบโตจากเด็กไร้ความมั่นใจสู่ผู้นำที่ปกป้องเพื่อนด้วยเปลวไฟธาตุนภา']] },
-    { names: ['Gokudera'], sections: [['ภาพรวม · ABOUT', 'โกคุเดระ ฮายาโตะ มือขวาของซึนะ ผู้ภักดีสุดหัวใจและหัวร้อน เชี่ยวชาญระเบิดและเปลวไฟธาตุพายุ เบื้องหลังความก้าวร้าวคือความเคารพซึนะอย่างที่สุด']] },
+    { names: ['Gokudera'], sections: [['ภาพรวม · ABOUT', 'โกคุเดระ ฮายาโตะ มือขวาของซึนะ ผู้ภักดีสุดหัวใจและหัวร้อน เชี่ยวชาญระเบิดและเปลวไฟธาตุวายุ เบื้องหลังความก้าวร้าวคือความเคารพซึนะอย่างที่สุด']] },
     { names: ['Takeshi'], sections: [['ภาพรวม · ABOUT', 'ยามาโมโตะ ทาเคชิ นักเบสบอลร่าเริงที่กลายเป็นผู้พิทักษ์สายฝนของวองโกล่า ใช้วิชาดาบชิงุเระ โซเอ็น จิตใจดีและมองโลกในแง่บวกเสมอ']] },
     { names: ['Hibari'], sections: [['ภาพรวม · ABOUT', 'ฮิบาริ เคียวยะ หัวหน้าฝ่ายปกครองผู้รักความสงบและเกลียดการรวมกลุ่ม แข็งแกร่งที่สุดคนหนึ่ง ใช้ทงฟาและเปลวไฟธาตุเมฆา ติดวลี "จะกัดให้ตาย"']] },
-    { names: ['Mukuro'], sections: [['ภาพรวม · ABOUT', 'โรคุโด มุคุโระ จอมมายาผู้ควบคุมเปลวไฟธาตุหมอกและวิถีหกภพ เคยเป็นศัตรูก่อนกลายเป็นพันธมิตร ลึกลับและคาดเดายาก ใฝ่ฝันจะล้มมาเฟีย']] },
-    { names: ['Chrome'], sections: [['ภาพรวม · ABOUT', 'คุโรมุ โดคุโระ เด็กสาวขี้อายผู้ใช้เปลวไฟธาตุหมอกร่วมกับมุคุโระ ร่างกายของเธอคงอยู่ได้ด้วยพลังลวงตา เธอค่อยๆ เข้มแข็งขึ้นในฐานะผู้พิทักษ์หมอก']] },
+    { names: ['Mukuro'], sections: [['ภาพรวม · ABOUT', 'โรคุโด มุคุโระ จอมมายาผู้ควบคุมเปลวไฟธาตุสายหมอกและวิถีหกภพ เคยเป็นศัตรูก่อนกลายเป็นพันธมิตร ลึกลับและคาดเดายาก ใฝ่ฝันจะล้มมาเฟีย']] },
+    { names: ['Chrome'], sections: [['ภาพรวม · ABOUT', 'คุโรมุ โดคุโระ เด็กสาวขี้อายผู้ใช้เปลวไฟธาตุสายหมอกร่วมกับมุคุโระ ร่างกายของเธอคงอยู่ได้ด้วยพลังลวงตา เธอค่อยๆ เข้มแข็งขึ้นในฐานะผู้พิทักษ์หมอก']] },
     { names: ['Lambo'], sections: [['ภาพรวม · ABOUT', 'แลมโบ้ เด็กน้อยมาเฟียเผ่าบอวิโน่จอมกวน ผู้พิทักษ์สายฟ้าของวองโกล่า ชอบงอแงและขี้โม้ มีบาซูก้าสิบปีที่สลับร่างตัวเองในอนาคตได้']] },
     { names: ['Reborn'], sections: [['ภาพรวม · ABOUT', 'รีบอร์น นักฆ่าอันดับหนึ่งในร่างทารก ติวเตอร์จอมโหดของซึนะ และหนึ่งในอาร์โคบาเลโน่ เฉียบคม เจ้าเล่ห์ และเก่งกาจรอบด้าน ใช้ปืนและกิ้งก่าแปลงร่างเลออน']] },
     { names: ['Ryouhei'], sections: [['ภาพรวม · ABOUT', 'ซาซางาวะ เรียวเฮย์ นักมวยสุดคลั่งพลังผู้พิทักษ์สายพระอาทิตย์ ติดวลี "สุดขีด!" ร่าเริงและทุ่มเทเต็มที่เสมอ']] },
