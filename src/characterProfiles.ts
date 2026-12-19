@@ -26,13 +26,13 @@ const SERIES_OVERRIDES: Record<number, OverrideDef[]> = {
 
     // ---- Arcobaleno ----
     { names: ['Reborn'], gender: 'ชาย', power: 'เปลวไฟธาตุอรุณ (Sun) · Arcobaleno', weapon: 'ปืน · Leon (กิ้งก่าแปลงร่าง)', affiliation: 'อาร์โคบาเลโน่ (จุกเหลือง) · ติวเตอร์วองโกล่า' },
-    { names: ['Colonnello'], gender: 'ชาย', power: 'Arcobaleno (สายฝน)', weapon: 'ปืนไรเฟิล', affiliation: 'อาร์โคบาเลโน่ (จุกน้ำเงิน)' },
-    { names: ['Verde'], gender: 'ชาย', power: 'Arcobaleno (สายฟ้า)', weapon: 'เทคโนโลยี · หุ่นยนต์', affiliation: 'อาร์โคบาเลโน่ (จุกเขียว)' },
-    { names: ['Skull'], gender: 'ชาย', power: 'Arcobaleno (เมฆ)', weapon: 'มอเตอร์ไซค์ · สตันต์', affiliation: 'อาร์โคบาเลโน่ (จุกม่วง)' },
-    { names: ['Fon'], gender: 'ชาย', power: 'Arcobaleno (พายุ)', weapon: 'ศิลปะการต่อสู้', affiliation: 'อาร์โคบาเลโน่ (จุกแดง)' },
-    { names: ['Luce'], gender: 'หญิง', power: 'Arcobaleno (ท้องฟ้า, รุ่นก่อน)', affiliation: 'อาร์โคบาเลโน่ · Giglio Nero' },
-    { names: ['Aria'], gender: 'หญิง', power: 'Arcobaleno (ท้องฟ้า)', affiliation: 'Giglio Nero · อาร์โคบาเลโน่' },
-    { names: ['Uni'], gender: 'หญิง', power: 'Arcobaleno (ท้องฟ้า)', affiliation: 'Giglio Nero · อาร์โคบาเลโน่' },
+    { names: ['Colonnello'], gender: 'ชาย', power: 'Arcobaleno (พิรุณ)', weapon: 'ปืนไรเฟิล', affiliation: 'อาร์โคบาเลโน่ (จุกน้ำเงิน)' },
+    { names: ['Verde'], gender: 'ชาย', power: 'Arcobaleno (อัสนี)', weapon: 'เทคโนโลยี · หุ่นยนต์', affiliation: 'อาร์โคบาเลโน่ (จุกเขียว)' },
+    { names: ['Skull'], gender: 'ชาย', power: 'Arcobaleno (เมฆา)', weapon: 'มอเตอร์ไซค์ · สตันต์', affiliation: 'อาร์โคบาเลโน่ (จุกม่วง)' },
+    { names: ['Fon'], gender: 'ชาย', power: 'Arcobaleno (วายุ)', weapon: 'ศิลปะการต่อสู้', affiliation: 'อาร์โคบาเลโน่ (จุกแดง)' },
+    { names: ['Luce'], gender: 'หญิง', power: 'Arcobaleno (นภา, รุ่นก่อน)', affiliation: 'อาร์โคบาเลโน่ · Giglio Nero' },
+    { names: ['Aria'], gender: 'หญิง', power: 'Arcobaleno (นภา)', affiliation: 'Giglio Nero · อาร์โคบาเลโน่' },
+    { names: ['Uni'], gender: 'หญิง', power: 'Arcobaleno (นภา)', affiliation: 'Giglio Nero · อาร์โคบาเลโน่' },
 
     // ---- Varia / Millefiore ----
     { names: ['Xanxus'], gender: 'ชาย', power: 'Flame of Wrath (เปลวพิโรธ)', weapon: 'ปืนคู่ X-Guns', affiliation: 'Varia — หัวหน้า (วองโกล่า)' },
