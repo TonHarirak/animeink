@@ -207,6 +207,43 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
     { title: 'ทีมอเมริกา (Xeno/Stanley)', names: ['Xeno', 'Snyder, Stanley', 'Brody', 'Barrios', 'Adams, Max', 'Wright, Luna', 'Joel'] },
   ],
 
+  // ----- Death Note -----
+  1535: [
+    { title: 'ทีมสืบสวน (Task Force / L)', names: ['Lawliet', 'River', 'Keehl', 'Jeevas', 'Wammy', 'Matsuda', 'Souichirou Yagami', 'Shuuichi Aizawa', 'Mogi', 'Hideki Ide', 'Ukita', 'Naomi', 'Raye', 'Bullook', 'Stephen Loud'] },
+    { title: 'ฝ่ายคิระ (Kira)', names: ['Light Yagami', 'Misa', 'Mikami', 'Takada'] },
+    { title: 'กลุ่มโยซึบะ (Yotsuba Group)', names: ['Higuchi', 'Namikawa', 'Masahiko Kida', 'Eiichi Takahashi', 'Hatori', 'Suguru Shimura', 'Takeshi Ooi', 'Shingo Midou'] },
+    { title: 'ชินิงามิ (Shinigami)', names: ['Ryuk', 'Rem', 'Shidoh', 'Jealous', 'Guuk'] },
+  ],
+
+  // ----- Demon Slayer: Kimetsu no Yaiba -----
+  38000: [
+    { title: 'หน่วยพิฆาตอสูร (Demon Slayer Corps)', names: ['Tanjirou', 'Zenitsu', 'Inosuke', 'Giyuu', 'Kyoujurou', 'Shinobu', 'Tengen', 'Mitsuri', 'Muichirou', 'Obanai', 'Sanemi', 'Gyoumei', 'Kanao', 'Genya', 'Kochou', 'Urokodaki', 'Kuwajima', 'Sabito', 'Makomo', 'Murata', 'Aoi Kanzaki', 'Naho', 'Kiyo Terauchi', 'Sumi', 'Gotou', 'Haganezuka'] },
+    { title: 'อสูร (Demons)', names: ['Muzan', 'Kibutsuji', 'Rui', 'Enmu', 'Nakime', 'Kaigaku', 'Susamaru', 'Yahaba', 'Kyougai', 'Kamanue', 'Wakuraba', 'Mukago', 'Teoni', 'Numa Oni', 'Kumo Oni', 'Odou no Oni', 'Tsunojou Oni', 'Shita Oni', 'Asakusa Oni'] },
+    { title: 'ตระกูลคามาโดะ (Kamado Family)', names: ['Kamado'] },
+    { title: 'ตระกูลอุบุยาชิกิ (Ubuyashiki Family)', names: ['Ubuyashiki'] },
+  ],
+
+  // ----- Chainsaw Man -----
+  44511: [
+    { title: 'ฝ่ายความปลอดภัยสาธารณะ (Public Safety)', names: ['Denji', 'Power', 'Aki Hayakawa', 'Makima', 'Himeno', 'Kishibe', 'Kobeni', 'Hirokazu Arai', 'Madoka', 'Kurose', 'Beam', 'Pochita'] },
+    { title: 'ศัตรู (Antagonists)', names: ['Reze', 'Samurai Sword', 'Sawatari', 'Prinz', 'Michiko'] },
+    { title: 'ปิศาจ (Devils)', names: ['Tenshi no Akuma', 'Bouryoku', 'Mirai no Akuma', 'Kitsune no Akuma', 'Yuurei no Akuma', 'Tomato no Akuma', 'Eien no Akuma', 'Hiru no Akuma', 'Noroi no Akuma', 'Namako no Akuma', 'Koumori no Akuma', 'Zombie no Akuma', 'Sakana no Akuma', 'Nyaako'] },
+  ],
+
+  // ----- Spy x Family -----
+  50265: [
+    { title: 'ครอบครัวฟอร์เจอร์ (Forger Family)', names: ['Forger', 'Bond', 'Briar'] },
+    { title: 'หน่วยจารกรรม WISE', names: ['Loid', 'Sylvia', 'Franky', 'Sherwood'] },
+    { title: 'โรงเรียนอีเดน (Eden Academy)', names: ['Damian', 'Becky', 'Henderson', 'Emile', 'Ewen', 'Donovan', 'Swan', 'Walter Evans', 'Bill Watkins'] },
+  ],
+
+  // ----- Code Geass -----
+  1575: [
+    { title: 'อัศวินดำ (Black Knights)', names: ['Lelouch', 'C.C.', 'Stadtfeld', 'Oogi', 'Tamaki', 'Toudou', 'Kaguya', 'Diethard', 'Rakshata', 'Xingke', 'Chiba', 'Senba', 'Asahina', 'Urabe', 'Yoshitaka Minami', 'Sugiyama', 'Naoto', 'Naomi Inoue', 'Sayoko', 'Kirihara'] },
+    { title: 'จักรวรรดิบริทาเนีย (Britannia)', names: ['Charles', 'Schneizel', 'Cornelia', 'Euphemia', 'Clovis', 'Nunnally', 'Marianne', 'V.V.', 'Odysseus', 'Jeremiah', 'Villetta', 'Guilford', 'Darlton', 'Kewell', 'Bartley', 'Suzaku', 'Alicia', 'Sawasaki'] },
+    { title: 'โรงเรียนแอชฟอร์ด (Ashford Academy)', names: ['Shirley', 'Milly', 'Rivalz', 'Nina', 'Lloyd', 'Croomy', 'Arthur'] },
+  ],
+
   // ----- Gintama (shared across season entries) -----
   28977: GINTAMA,
   9969: GINTAMA,
