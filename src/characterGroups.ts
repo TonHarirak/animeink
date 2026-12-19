@@ -202,7 +202,7 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
 
   // ----- Dr. Stone (catalog uses MAL id 38691) -----
   38691: [
-    { title: 'อาณาจักรวิทยาศาสตร์ (Kingdom of Science)', names: ['Ishigami, Senkuu', 'Chrome', 'Kaseki', 'Suika', 'Kohaku', 'Asagiri, Gen', 'Nanami, Ryuusui', 'Saionji', 'Ooki, Taiju', 'Ogawa, Yuzuriha', 'Kinrou', 'Ginrou', 'Ruri', 'Francois', 'Chelsea', 'Magma', 'Kokuyou', 'Soyuz', 'Amaryllis'] },
+    { title: 'อาณาจักรวิทยาศาสตร์ (Kingdom of Science)', names: ['Ishigami, Senkuu', 'Chrome', 'Kaseki', 'Suika', 'Kohaku', 'Asagiri, Gen', 'Nanami, Ryuusui', 'Saionji', 'Ooki, Taiju', 'Ogawa, Yuzuriha', 'Kinrou', 'Ginrou', 'Ruri', 'Francois', 'Chelsea', 'Magma', 'Kokuyou', 'Soyuz', 'Amaryllis', 'Nikki', 'Hokutouzai', 'Kurita', 'Chalk', 'Connie', 'Garnet', 'Jasper', 'Turquoise', 'Sapphire', 'Beryl'] },
     { title: 'จักรวรรดิสึคาสะ (Tsukasa Empire)', names: ['Shishiou, Tsukasa', 'Hyouga', 'Momiji, Homura', 'Mozu'] },
     { title: 'ทีมอเมริกา (Xeno/Stanley)', names: ['Xeno', 'Snyder, Stanley', 'Brody', 'Barrios', 'Adams, Max', 'Wright, Luna', 'Joel'] },
   ],
