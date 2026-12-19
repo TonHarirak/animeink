@@ -170,8 +170,9 @@ export const SERIES_GROUPS: Record<number, GroupDef[]> = {
   5114: [
     { title: 'พี่น้องเอลริค & พวกพ้อง (Elric)', names: ['Elric, Edward', 'Elric, Alphonse', 'Rockbell, Winry', 'Hohenheim', 'Curtis, Izumi', 'Rockbell, Pinako', 'Elric, Trisha'] },
     { title: 'โฮมุนคูลุส (Homunculi)', names: ['Lust', 'Gluttony', 'Greed', 'Envy', 'Sloth', 'Homunculus', 'Bradley, King', 'Bradley, Selim'] },
-    { title: 'กองทัพอเมสทริส (State Military)', names: ['Mustang', 'Hawkeye, Riza', 'Armstrong', 'Hughes, Maes', 'Havoc', 'Breda', 'Falman', 'Fuery', 'Scar', 'Kimblee', 'Grumman', 'Buccaneer', 'Miles', 'Ross, Maria'] },
-    { title: 'อาณาจักรซิง (Xing)', names: ['Yao, Ling', 'Lan Fan', 'Chang, Mei'] },
+    { title: 'กองทัพอเมสทริส (State Military)', names: ['Mustang', 'Hawkeye, Riza', 'Armstrong', 'Hughes, Maes', 'Havoc', 'Breda', 'Falman', 'Fuery', 'Kimblee', 'Grumman', 'Buccaneer', 'Miles', 'Ross, Maria', 'Basque', 'Marcoh'] },
+    { title: 'นักรบอิชบาล (Ishvalans)', names: ['Scar'] },
+    { title: 'อาณาจักรซิง (Xing)', names: ['Yao, Ling', 'Lan Fan', 'Chang, May', 'Foo', 'Shao May'] },
   ],
 
   // ----- Hunter x Hunter (2011) -----
